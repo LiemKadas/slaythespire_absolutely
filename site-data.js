@@ -119,9 +119,9 @@ window.siteData = {
     title: "Liem's Resume",
     description:
       "A concise view of my professional background, showcasing my most relevant experience and skillset.",
-    pdf: "assets/pdfs/liem-kadas-resume.pdf?v=20261130-1",
-    preview: "assets/previews/resume.png?v=20261130-1",
-    pages: ["assets/pdf-pages/resume-20260708/page-1.png?v=20261130-1"],
+    pdf: "assets/pdfs/liem-kadas-resume.pdf?v=20261207-1",
+    preview: "assets/previews/resume.png?v=20261207-1",
+    pages: ["assets/pdf-pages/resume-20260708/page-1.png?v=20261207-1"],
     button: "Open Resume",
     accent: "blue",
   },
